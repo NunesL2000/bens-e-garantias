@@ -1,0 +1,11 @@
+{
+  "id": 38,
+  "nome": "Inventário doméstico",
+  "linguagem": "Python",
+  "descricao": "Registro local de objeto, valor e vencimento da garantia.",
+  "execucao": "python app.py adicionar \"Mesa\" \"500\" \"2027-12-24\"",
+  "teste": [
+    "python",
+    "teste.py"
+  ]
+}
